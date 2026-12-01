@@ -26,7 +26,7 @@
             "type": "application",
             "bom-ref": "3d31ea6e-df06-42d5-ad5c-521548302d1a",
             "name": "CMSIS_DSP",
-            "version": "1.17.1",
+            "version": "1.18.0",
             "licenses": [
                 {
                     "license": {
@@ -54,7 +54,7 @@
             "type": "library",
             "bom-ref": "3d31ea6e-df06-42d5-ad5c-521548302d1a---7fcb1e7f-1eb7-4ae5-9ba3-c15eb13ec7e2",
             "name": "ARM-software/CMSIS-DSP",
-            "version": "v1.17.1",
+            "version": "v1.18.0",
             "licenses": [
                 {
                     "license": {
